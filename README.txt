@@ -16,3 +16,7 @@ Main features:
 - Copy button for partner code 34H86
 - Direct link button to https://affs.click/R0NcD
 - Basic SEO meta tags included
+
+
+Deployed URL:
+https://xm-partner-code-34h86.vercel.app/
